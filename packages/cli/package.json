@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "@heretek-ai/es-core": "workspace:*",
-    "zod": "4.6.5"
+    "zod": "4.6.6"
   },
   "engines": {
     "node": ">=22"
